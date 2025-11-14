@@ -1,0 +1,10 @@
+
+*.log
+*.tmp
+*.obj
+*.exe
+/node_modules/
+/bin/
+/obj/
+config.ini
+.env
